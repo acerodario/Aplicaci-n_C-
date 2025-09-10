@@ -1,0 +1,22 @@
+﻿
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Financiera</title>
+    <link rel="stylesheet" href="~/css/admin/movimientos/aprobar.css" />
+</head>
+<body>
+    <header class="header">
+        <h1>Financiera</h1>
+        <a asp-controller="Home" asp-action="Index" class="back-button">← Volver al Panel</a>
+    </header>
+
+    <div class="container">
+        @RenderBody()
+    </div>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,91 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutSalidas.cshtml";
+}
+
+
+<div class="main-card">
+    <div class="title-section">
+        <div class="title-icon">📤</div>
+        <h2>Registrar Salidas (ventas, mermas, consumo interno)</h2>
+    </div>
+
+    <div class="section-header">
+        <span class="section-icon">📋</span>
+        <h3 class="section-title">Selecciona el Tipo de Salida</h3>
+    </div>
+
+    <div class="options-grid">
+        <div class="option-card" onclick="selectOption('venta')">
+            <div class="option-icon">💰</div>
+            <div class="option-content">
+                <div class="option-title">Venta a Cliente</div>
+                <div class="option-description">Registra productos vendidos a clientes finales o mayoristas.</div>
+            </div>
+        </div>
+
+        <div class="option-card" onclick="selectOption('merma')">
+            <div class="option-icon">⚠️</div>
+            <div class="option-content">
+                <div class="option-title">Merma de Productos</div>
+                <div class="option-description">Productos dañados, vencidos o perdidos que salen del inventario.</div>
+            </div>
+        </div>
+
+        <div class="option-card" onclick="selectOption('consumo')">
+            <div class="option-icon">🏢</div>
+            <div class="option-content">
+                <div class="option-title">Consumo Interno</div>
+                <div class="option-description">Productos utilizados para uso interno de la empresa o muestras.</div>
+            </div>
+        </div>
+
+        <div class="option-card" onclick="selectOption('donacion')">
+            <div class="option-icon">🎁</div>
+            <div class="option-content">
+                <div class="option-title">Donación</div>
+                <div class="option-description">Productos donados a instituciones o entidades benéficas.</div>
+            </div>
+        </div>
+
+        <div class="option-card" onclick="selectOption('promocion')">
+            <div class="option-icon">🎉</div>
+            <div class="option-content">
+                <div class="option-title">Promoción/Regalo</div>
+                <div class="option-description">Productos entregados como promociones o regalos a clientes.</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function selectOption(type) {
+            const cards = document.querySelectorAll('.option-card');
+            cards.forEach(card => {
+                card.style.transform = '';
+                card.style.boxShadow = '';
+                card.style.borderColor = '#ecf0f1';
+            });
+
+            const selectedCard = event.currentTarget;
+            selectedCard.style.transform = 'translateY(-5px) scale(1.02)';
+            selectedCard.style.boxShadow = '0 20px 40px rgba(22, 160, 133, 0.3)';
+            selectedCard.style.borderColor = '#16a085';
+
+            setTimeout(() => {
+                alert(`Seleccionaste: ${getOptionName(type)}`);
+            }, 300);
+        }
+
+        function getOptionName(type) {
+            const names = {
+                'venta': 'Venta a Cliente',
+                'merma': 'Merma de Productos',
+                'consumo': 'Consumo Interno',
+                'donacion': 'Donación',
+                'promocion': 'Promoción/Regalo'
+            };
+            return names[type] || type;
+        }
+    </script>
+}

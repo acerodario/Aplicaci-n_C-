@@ -1,0 +1,132 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutEditar.cshtml";
+}
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financiera - Editar Producto</title>
+    <link rel="stylesheet" href="~/css/admin/productos/editar/editar.css" />
+</head>
+<body>
+    <header class="header">
+        <h1>Financiera</h1>
+        <button class="back-btn" onclick="location.href='@Url.Action("Admin", "Admin")'">
+            ← Volver al Panel
+        </button>
+    </header>
+
+
+    <div class="container">
+        <div class="page-header">
+            <div class="page-title">
+                <div class="icon">✏️</div>
+                <h2>Editar Producto</h2>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <div class="form-content">
+                <div class="form-grid">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">
+                                📦 Nombre del Producto <span class="required">*</span>
+                            </label>
+                            <input type="text" class="form-input" value="iPhone 15 Pro Max" placeholder="Ej: iPhone 15 Pro Max">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">
+                                🏷️ Código/SKU <span class="required">*</span>
+                            </label>
+                            <input type="text" class="form-input" value="IP15PM-256-BLK" placeholder="Ej: IP15PM-256-BLK">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">
+                                📁 Categoría <span class="required">*</span>
+                            </label>
+                            <select class="form-select">
+                                <option value="">Seleccionar categoría...</option>
+                                <option value="electronica" selected>Electrónica</option>
+                                <option value="ropa">Ropa y Accesorios</option>
+                                <option value="hogar">Hogar y Jardín</option>
+                                <option value="deportes">Deportes</option>
+                                <option value="libros">Libros</option>
+                                <option value="juguetes">Juguetes</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">
+                                🏢 Marca
+                            </label>
+                            <input type="text" class="form-input" value="Apple" placeholder="Ej: Apple, Samsung, Nike...">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">
+                                💰 Precio de Costo <span class="required">*</span>
+                            </label>
+                            <input type="number" class="form-input" value="850.00" step="0.01" placeholder="0.00">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">
+                                💵 Precio de Venta <span class="required">*</span>
+                            </label>
+                            <input type="number" class="form-input" value="1200.00" step="0.01" placeholder="0.00">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">
+                                📦 Stock Actual
+                            </label>
+                            <input type="number" class="form-input" value="25" placeholder="0">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">
+                                ⚠️ Stock Mínimo
+                            </label>
+                            <input type="number" class="form-input" value="5" placeholder="0">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">
+                            📝 Descripción
+                        </label>
+                        <textarea class="form-textarea" placeholder="Descripción detallada del producto...">iPhone 15 Pro Max con pantalla de 6.7 pulgadas, chip A17 Pro, cámara de 48MP y 256GB de almacenamiento. Color Negro Titanio.</textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn btn-secondary">❌ Cancelar</button>
+                <button class="btn btn-primary">💾 Guardar Cambios</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Efectos hover para los botones
+        const buttons = document.querySelectorAll('.btn');
+        buttons.forEach(btn => {
+            btn.addEventListener('mouseenter', function () {
+                this.style.transform = 'translateY(-1px)';
+            });
+
+            btn.addEventListener('mouseleave', function () {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body>
+</html>

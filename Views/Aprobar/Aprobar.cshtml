@@ -1,0 +1,73 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutAprobar.cshtml";
+}
+
+
+<div class="main-card">
+    <div class="title-section">
+        <div class="title-icon">✅</div>
+        <h2>Aprobar ajustes grandes de inventario</h2>
+    </div>
+
+    <div class="alert-section">
+        <div class="alert-icon">⚠️</div>
+        <div class="alert-content">
+            <h3>Autorización Requerida</h3>
+            <p>Los siguientes ajustes requieren aprobación debido a su alto impacto en el inventario y valor monetario.</p>
+        </div>
+    </div>
+
+    <div class="stats-overview">
+        <div class="stat-card pending">
+            <div class="stat-title">Ajustes Pendientes</div>
+            <div class="stat-value">7</div>
+            <div class="stat-subtitle">Esperando aprobación</div>
+        </div>
+        <div class="stat-card high-impact">
+            <div class="stat-title">Alto Impacto</div>
+            <div class="stat-value">3</div>
+            <div class="stat-subtitle">Prioridad crítica</div>
+        </div>
+        <div class="stat-card total-value">
+            <div class="stat-title">Valor Total</div>
+            <div class="stat-value">$2.8M</div>
+            <div class="stat-subtitle">En ajustes pendientes</div>
+        </div>
+    </div>
+
+    <div class="filters-section">
+        <div class="filters-grid">
+            <div class="filter-group">
+                <label class="filter-label">Prioridad</label>
+                <select class="filter-input">
+                    <option value="">Todas las prioridades</option>
+                    <option value="high">Alta prioridad</option>
+                    <option value="medium">Prioridad media</option>
+                    <option value="low">Prioridad baja</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label class="filter-label">Solicitante</label>
+                <select class="filter-input">
+                    <option value="">Todos los usuarios</option>
+                    <option value="admin">Administradores</option>
+                    
+                    <option value="operator">Operadores</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label class="filter-label">Fecha Solicitud</label>
+                <input type="date" class="filter-input">
+            </div>
+            <div class="filter-group">
+                <label class="filter-label">Valor Mínimo</label>
+                <input type="number" class="filter-input" placeholder="$100,000">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="adjustments-list">
+    <!-- Aquí pegas los <div class="adjustment-card"> ... de tu HTML original -->
+</div>
+

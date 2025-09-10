@@ -1,0 +1,99 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutAjustar.cshtml";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="icon">⚖️</div>
+        <h2>Ajustar Cantidades Manualmente</h2>
+    </div>
+</div>
+
+<div class="search-section">
+    <div class="search-row">
+        <div class="search-group">
+            <label class="search-label">🔍 Buscar Producto</label>
+            <input type="text" class="search-input" placeholder="Buscar por nombre, código/SKU o marca..." value="iPhone 15 Pro Max">
+        </div>
+        <button class="search-btn">🔍 Buscar</button>
+    </div>
+</div>
+
+<div class="product-container">
+    <div class="product-header">
+        <div class="found-product">
+            <div class="product-icon">📱</div>
+            <div class="product-info">
+                <h3>iPhone 15 Pro Max</h3>
+                <p>SKU: IP15PM-256-BLK • Categoría: Electrónica • Marca: Apple</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="adjustment-content">
+        <div class="current-stock">
+            <div class="stock-label">STOCK ACTUAL</div>
+            <div class="stock-value">25 <span class="stock-unit">unidades</span></div>
+        </div>
+
+        <div class="adjustment-form">
+            <div class="adjustment-row">
+                <div class="adjustment-group">
+                    <label class="adjustment-label">📦 Nueva Cantidad <span class="required">*</span></label>
+                    <div class="quantity-input-group">
+                        <button class="quantity-btn" type="button" id="decreaseBtn">-</button>
+                        <input type="number" class="quantity-input" value="25" min="0" id="quantityInput">
+                        <button class="quantity-btn" type="button" id="increaseBtn">+</button>
+                    </div>
+                </div>
+                <div class="adjustment-group">
+                    <label class="adjustment-label">📋 Tipo de Ajuste <span class="required">*</span></label>
+                    <select class="adjustment-select" id="adjustmentType">
+                        <option value="">Seleccionar tipo...</option>
+                        <option value="inventory">Ajuste de Inventario</option>
+                        <option value="damaged">Productos Dañados</option>
+                        <option value="lost">Productos Perdidos</option>
+                        <option value="found">Productos Encontrados</option>
+                        <option value="return">Devolución de Cliente</option>
+                        <option value="correction">Corrección de Error</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="adjustment-group">
+                <label class="adjustment-label">📝 Motivo del Ajuste <span class="required">*</span></label>
+                <textarea class="adjustment-textarea" placeholder="Describe detalladamente el motivo del ajuste de cantidad..."></textarea>
+            </div>
+
+            <div class="preview-section">
+                <div class="preview-title">
+                    <div class="icon">👁️</div>
+                    <span>Vista Previa del Ajuste</span>
+                </div>
+                <div class="preview-grid">
+                    <div class="preview-item">
+                        <span class="preview-label">Stock Anterior:</span>
+                        <span class="preview-value">25 unidades</span>
+                    </div>
+                    <div class="preview-item">
+                        <span class="preview-label">Stock Nuevo:</span>
+                        <span class="preview-value" id="newStockPreview">25 unidades</span>
+                    </div>
+                    <div class="preview-item">
+                        <span class="preview-label">Diferencia:</span>
+                        <span class="preview-value" id="differencePreview">0 unidades</span>
+                    </div>
+                    <div class="preview-item">
+                        <span class="preview-label">Tipo de Movimiento:</span>
+                        <span class="preview-value" id="movementPreview">Sin cambios</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="action-buttons">
+        <button class="btn btn-secondary">❌ Cancelar</button>
+        <button class="btn btn-primary">💾 Aplicar Ajuste</button>
+    </div>
+</div>

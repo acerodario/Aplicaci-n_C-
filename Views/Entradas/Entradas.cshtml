@@ -1,0 +1,155 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutEntradas.cshtml";
+}
+
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="icon">📥</div>
+        <h2>Registrar Entradas (compras, devoluciones)</h2>
+    </div>
+</div>
+
+<div class="entry-type-section">
+    <h3 class="section-title">📋 Selecciona el Tipo de Entrada</h3>
+    <div class="entry-types">
+        <div class="entry-type-card" data-type="purchase">
+            <div class="card-header">
+                <div class="card-icon">🛒</div>
+                <h4 class="card-title">Compra a Proveedor</h4>
+            </div>
+            <p class="card-description">Registra productos nuevos comprados a proveedores o distribuidores.</p>
+        </div>
+        <div class="entry-type-card" data-type="return">
+            <div class="card-header">
+                <div class="card-icon">↩️</div>
+                <h4 class="card-title">Devolución de Cliente</h4>
+            </div>
+            <p class="card-description">Productos devueltos por clientes que regresan al inventario.</p>
+        </div>
+        <div class="entry-type-card" data-type="transfer">
+            <div class="card-header">
+                <div class="card-icon">🔄</div>
+                <h4 class="card-title">Transferencia</h4>
+            </div>
+            <p class="card-description">Transferencias desde otras sucursales o almacenes.</p>
+        </div>
+        <div class="entry-type-card" data-type="found">
+            <div class="card-header">
+                <div class="card-icon">🔍</div>
+                <h4 class="card-title">Productos Encontrados</h4>
+            </div>
+            <p class="card-description">Productos encontrados durante revisiones de inventario.</p>
+        </div>
+    </div>
+</div>
+
+<div class="form-container" id="entryForm">
+    <div class="form-header">
+        <div class="form-header-title">
+            <div class="icon" id="formIcon">🛒</div>
+            <h3 id="formTitle">Compra a Proveedor</h3>
+        </div>
+    </div>
+
+    <div class="form-content">
+        <div class="form-grid">
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">🏢 Proveedor/Origen <span class="required">*</span></label>
+                    <input type="text" class="form-input" placeholder="Ej: Apple Store, Samsung Direct..." />
+                </div>
+                <div class="form-group">
+                    <label class="form-label">📄 Número de Factura/Referencia</label>
+                    <input type="text" class="form-input" placeholder="Ej: FAC-2024-001" />
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">📅 Fecha de Entrada <span class="required">*</span></label>
+                    <input type="date" class="form-input" />
+                </div>
+                <div class="form-group">
+                    <label class="form-label">💰 Costo Total</label>
+                    <input type="number" class="form-input" step="0.01" placeholder="0.00" />
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">🔍 Buscar Producto <span class="required">*</span></label>
+                <div class="product-search">
+                    <input type="text" class="form-input" placeholder="Buscar por nombre, código/SKU o marca..." id="productSearch" />
+                    <div class="product-results" id="productResults">
+                        <div class="product-result">
+                            <div class="result-name">iPhone 15 Pro Max</div>
+                            <div class="result-details">SKU: IP15PM-256-BLK • Stock: 25 unidades</div>
+                        </div>
+                        <div class="product-result">
+                            <div class="result-name">iPhone 15 Pro</div>
+                            <div class="result-details">SKU: IP15P-128-BLU • Stock: 15 unidades</div>
+                        </div>
+                        <div class="product-result">
+                            <div class="result-name">iPhone 14</div>
+                            <div class="result-details">SKU: IP14-64-BLK • Stock: 8 unidades</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">📦 Cantidad a Ingresar <span class="required">*</span></label>
+                    <div class="quantity-controls">
+                        <button class="qty-btn" type="button" id="decreaseQty">-</button>
+                        <input type="number" class="qty-input" value="1" min="1" id="quantityInput" />
+                        <button class="qty-btn" type="button" id="increaseQty">+</button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">💵 Costo Unitario</label>
+                    <input type="number" class="form-input" step="0.01" placeholder="0.00" />
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">📝 Observaciones</label>
+                <textarea class="form-textarea" placeholder="Notas adicionales sobre esta entrada..."></textarea>
+            </div>
+
+            <div class="summary-section">
+                <div class="summary-title">
+                    <div class="icon">📊</div>
+                    <span>Resumen de la Entrada</span>
+                </div>
+                <div class="summary-grid">
+                    <div class="summary-item">
+                        <span class="summary-label">Producto:</span>
+                        <span class="summary-value">No seleccionado</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Cantidad:</span>
+                        <span class="summary-value">1 unidad</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Stock Actual:</span>
+                        <span class="summary-value">--</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Nuevo Stock:</span>
+                        <span class="summary-value">--</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="action-buttons">
+        <a asp-controller="Admin" asp-action="Index" class="btn btn-secondary">❌ Cancelar</a>
+        <button type="submit" class="btn btn-primary">📥 Registrar Entrada</button>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/admin/registrarEntradas.js"></script>
+}

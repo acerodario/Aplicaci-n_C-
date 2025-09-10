@@ -1,0 +1,105 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+
+<!-- Panel Header -->
+<div class="panel-header">
+    <div class="panel-icon">👑</div>
+    <h1 class="panel-title">Panel de Administrador</h1>
+</div>
+
+<!-- Sections Grid -->
+<div class="sections-grid" id="sectionsGrid">
+    <!-- Sección Finanzas -->
+    <div class="section-box">
+        <div class="section-header">
+            <div class="section-title">
+                <span class="section-title-icon">🛍️</span>
+                <span>Gestión de Productos</span>
+            </div>
+        </div>
+        <div class="section-actions">
+            <button class="action-btn" onclick="location.href='@Url.Action("Agregar", "Productos")'">
+                <span class="action-icon">➕</span><span>Agregar productos</span>
+            </button>
+
+            <button class="action-btn" onclick="location.href='@Url.Action("Editar", "Editar")'">
+                <span class="action-icon">✏️</span><span>Editar productos</span>
+            </button>
+
+
+
+            <button class="action-btn" onclick="location.href='@Url.Action("Eliminar", "Eliminar")'">
+                <span class="action-icon">🗑️</span><span>Eliminar productos</span>
+            </button>
+
+            <button class="action-btn" onclick="location.href='@Url.Action("Ajustar", "Ajustar")'">
+                <span class="action-icon">🔧 </span><span>Ajustar cantidades manualmentea</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Sección Usuarios -->
+    <div class="section-box">
+        <div class="section-header">
+            <div class="section-title">
+                <span class="section-title-icon">📊</span>
+                <span>Movimientos de Inventario</span>
+            </div>
+        </div>
+        <div class="section-actions">
+            <button class="action-btn" onclick="location.href='@Url.Action("Entradas", "Entradas")'">
+                <span class="action-icon">📥</span><span>Registrar entradas (compras, devoluciones)</span>
+            </button>
+
+            <button class="action-btn" onclick="location.href='@Url.Action("Salidas", "Salidas")'">
+                <span class="action-icon">📤</span><span>Registrar salidas (ventas, mermas, consumo interno)</span>
+            </button>
+
+            <button class="action-btn" onclick="location.href='@Url.Action("Historial", "Historial")'">
+                <span class="action-icon">📋</span><span>Ver historial completo de movimientos</span>
+            </button>
+           
+            <button class="action-btn" onclick="location.href='@Url.Action("Aprobar", "Aprobar")'">
+                <span class="action-icon">✅</span><span>Aprobar ajustes grandes de inventario</span>
+            </button>
+        
+            
+           
+        </div>
+    </div>
+
+    <!-- Sección Reportes -->
+    <div class="section-box">
+        <div class="section-header">
+            <div class="section-title">
+                <span class="section-title-icon">📈</span>
+                <span>Reportes y Ecportaciòn</span>
+            </div>
+        </div>
+        <div class="section-actions">
+            <button class="action-btn"><span class="action-icon">📊</span><span>Reportes de stock actual</span></button>
+            <button class="action-btn"><span class="action-icon">📅</span><span>Movimientos por período</span></button>
+            <button class="action-btn"><span class="action-icon">⚠️</span><span>Productos con stock bajo</span></button>
+            <button class="action-btn"><span class="action-icon">💾 </span><span>Exportar en CSV, Excel, PDF</span></button>
+        </div>
+    </div>
+
+    <!-- Sección Configuración -->
+    <div class="section-box">
+        <div class="section-header">
+            <div class="section-title">
+                <span class="section-title-icon">👥</span>
+                <span>Gestión de Usuarios</span>
+            </div>
+        </div>
+        <div class="section-actions">
+            <button class="action-btn"><span class="action-icon">👤</span><span>Crear usuarios operadores</span></button>
+            <button class="action-btn"><span class="action-icon">🗑️</span><span>Eliminar usuarios operadores</span></button>
+        </div>
+    </div>
+
+   
+</div>
+

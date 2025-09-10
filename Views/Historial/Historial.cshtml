@@ -1,0 +1,86 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutHistorial.cshtml";
+}
+
+<div class="main-card">
+    <div class="title-section">
+        <div class="title-icon">📋</div>
+        <h2>Ver historial completo de movimientos</h2>
+    </div>
+
+    <div class="filters-section">
+        <div class="filter-group">
+            <label class="filter-label">Tipo de Movimiento</label>
+            <select class="filter-input" id="tipoFilter">
+                <option value="">Todos los movimientos</option>
+                <option value="entrada">Solo Entradas</option>
+                <option value="salida">Solo Salidas</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label class="filter-label">Fecha Desde</label>
+            <input type="date" class="filter-input" id="fechaDesde">
+        </div>
+        <div class="filter-group">
+            <label class="filter-label">Fecha Hasta</label>
+            <input type="date" class="filter-input" id="fechaHasta">
+        </div>
+        <div class="filter-group">
+            <label class="filter-label">Buscar Producto</label>
+            <input type="text" class="filter-input" id="productoFilter" placeholder="Nombre del producto...">
+        </div>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card entradas">
+            <div class="stat-title">Total Entradas</div>
+            <div class="stat-value">847</div>
+        </div>
+        <div class="stat-card salidas">
+            <div class="stat-title">Total Salidas</div>
+            <div class="stat-value">523</div>
+        </div>
+        <div class="stat-card total">
+            <div class="stat-title">Movimientos Total</div>
+            <div class="stat-value">1,370</div>
+        </div>
+    </div>
+</div>
+
+<div class="movements-table">
+    <div class="table-header">
+        <div class="table-title">Historial de Movimientos</div>
+        <button class="export-btn" onclick="exportData()">📊 Exportar</button>
+    </div>
+
+    <div class="table-content">
+        <table class="movements-list">
+            <thead>
+                <tr>
+                    <th>Tipo</th>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Monto</th>
+                    <th>Fecha</th>
+                    <th>Usuario</th>
+                    <th>Observaciones</th>
+                </tr>
+            </thead>
+            <tbody id="movementsTableBody">
+                @* Aquí van tus filas dinámicas desde el backend *@
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="pagination">
+    <button onclick="changePage('prev')">← Anterior</button>
+    <button class="active">1</button>
+    <button onclick="changePage(2)">2</button>
+    <button onclick="changePage(3)">3</button>
+    <button onclick="changePage('next')">Siguiente →</button>
+</div>
+
+@section Scripts {
+    <script src="~/js/movimientos/historial.js"></script>
+}

@@ -1,0 +1,24 @@
+﻿
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"] - Financiera</title>
+    <link rel="stylesheet" href="~/css/admin/productos/ajustar/ajustar.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="header">
+        <h1>Financiera</h1>
+        <button class="back-btn" onclick="location.href='@Url.Action("Admin", "Admin")'">
+            ← Volver al Panel
+        </button>
+    </header>
+
+    <div class="container">
+        @RenderBody()
+    </div>
+
+    <script src="~/js/ajustar.js" asp-append-version="true"></script>
+</body>
+</html>

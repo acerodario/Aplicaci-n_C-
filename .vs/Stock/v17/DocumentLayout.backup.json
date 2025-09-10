@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\Stock\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|c:\\users\\user\\source\\repos\\stock\\views\\aprobar\\aprobar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|solutionrelative:views\\aprobar\\aprobar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|c:\\users\\user\\source\\repos\\stock\\views\\admin\\admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|solutionrelative:views\\admin\\admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|c:\\users\\user\\source\\repos\\stock\\controllers\\aprobarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|solutionrelative:controllers\\aprobarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|c:\\users\\user\\source\\repos\\stock\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|c:\\users\\user\\source\\repos\\stock\\views\\shared\\_layoutaprobar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|solutionrelative:views\\shared\\_layoutaprobar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|c:\\users\\user\\source\\repos\\stock\\wwwroot\\css\\admin\\movimientos\\aprobar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|solutionrelative:wwwroot\\css\\admin\\movimientos\\aprobar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|c:\\users\\user\\source\\repos\\stock\\wwwroot\\css\\admin\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|solutionrelative:wwwroot\\css\\admin\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|c:\\users\\user\\source\\repos\\stock\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|solutionrelative:views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|c:\\users\\user\\source\\repos\\stock\\views\\shared\\_layouthistorial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|solutionrelative:views\\shared\\_layouthistorial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|c:\\users\\user\\source\\repos\\stock\\views\\historial\\historial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|solutionrelative:views\\historial\\historial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|c:\\users\\user\\source\\repos\\stock\\controllers\\historialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB65D87-A2D8-4732-936E-604391E70FCB}|Stock.csproj|solutionrelative:controllers\\historialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Admin.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Admin\\Admin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Admin.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Admin\\Admin.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Admin.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAD8AAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-05T19:11:22.677Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_LayoutAprobar.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Shared\\_LayoutAprobar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LayoutAprobar.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Shared\\_LayoutAprobar.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LayoutAprobar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T18:57:45.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Aprobar.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Aprobar\\Aprobar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Aprobar\\Aprobar.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Aprobar\\Aprobar.cshtml",
+              "RelativeToolTip": "Views\\Aprobar\\Aprobar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T18:57:20.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Stock\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Stock\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAUwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T18:55:06.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AprobarController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Stock\\Controllers\\AprobarController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AprobarController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Stock\\Controllers\\AprobarController.cs",
+              "RelativeToolTip": "Controllers\\AprobarController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T18:54:45.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "aprobar.css",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Stock\\wwwroot\\css\\admin\\movimientos\\aprobar.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\admin\\movimientos\\aprobar.css",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Stock\\wwwroot\\css\\admin\\movimientos\\aprobar.css",
+              "RelativeToolTip": "wwwroot\\css\\admin\\movimientos\\aprobar.css",
+              "ViewState": "AgIAAOABAAAAAAAAAAAQwAcCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-08T18:54:21.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "admin.css",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Stock\\wwwroot\\css\\admin\\admin.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\admin\\admin.css",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Stock\\wwwroot\\css\\admin\\admin.css",
+              "RelativeToolTip": "wwwroot\\css\\admin\\admin.css",
+              "ViewState": "AgIAAIYBAAAAAAAAAAAYwKABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-08T18:51:26.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T18:30:09.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_LayoutHistorial.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Shared\\_LayoutHistorial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LayoutHistorial.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Shared\\_LayoutHistorial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LayoutHistorial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T18:14:32.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Historial.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Historial\\Historial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Historial\\Historial.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Stock\\Views\\Historial\\Historial.cshtml",
+              "RelativeToolTip": "Views\\Historial\\Historial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T18:14:01.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HistorialController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Stock\\Controllers\\HistorialController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HistorialController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Stock\\Controllers\\HistorialController.cs",
+              "RelativeToolTip": "Controllers\\HistorialController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T18:13:01.873Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

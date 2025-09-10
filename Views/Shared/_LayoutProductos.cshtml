@@ -1,0 +1,33 @@
+﻿
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Sistema Financiero</title>
+    <link rel="stylesheet" href="~/css/admin/productos/agregar.css"/>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a href="#" class="logo">Financiera</a>
+            <a href="#" class="back-btn" onclick="goBack()">
+                <span>←</span>
+                <span>Volver al Panel</span>
+            </a>
+        </div>
+    </header>
+
+    @RenderBody()
+
+    @RenderSection("Scripts", required: false)
+
+    <script>
+        function goBack() {
+            if (confirm('¿Deseas volver? Los cambios no guardados se perderán.')) {
+                window.history.back();
+            }
+        }
+    </script>
+</body>
+</html>

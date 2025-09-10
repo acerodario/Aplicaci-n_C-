@@ -1,0 +1,128 @@
+﻿
+@{
+    Layout = "_LayoutProductos";
+    ViewData["Title"] = "Agregar Producto";
+}
+
+
+<main class="container">
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="page-icon">📦</div>
+        <h1 class="page-title">Agregar Nuevo Producto</h1>
+    </div>
+
+    <!-- Form Container -->
+    <div class="form-container">
+        <form id="productForm">
+            <div class="form-grid">
+                <!-- Información Básica -->
+                <div class="form-group">
+                    <label class="form-label" for="productName">
+                        📝 Nombre del Producto <span class="required">*</span>
+                    </label>
+                    <input type="text" id="productName" name="productName" class="form-input" placeholder="Ej: iPhone 15 Pro Max" required />
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="productCode">
+                        🏷️ Código/SKU <span class="required">*</span>
+                    </label>
+                    <input type="text" id="productCode" name="productCode" class="form-input" placeholder="Ej: IP15PM-256-BLK" required />
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="category">
+                        📂 Categoría <span class="required">*</span>
+                    </label>
+                    <select id="category" name="category" class="form-select" required>
+                        <option value="">Seleccionar categoría...</option>
+                        <option value="electronics">Electrónicos</option>
+                        <option value="clothing">Ropa y Accesorios</option>
+                        <option value="home">Hogar y Jardín</option>
+                        <option value="sports">Deportes</option>
+                        <option value="books">Libros</option>
+                        <option value="other">Otros</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="brand">🏢 Marca</label>
+                    <input type="text" id="brand" name="brand" class="form-input" placeholder="Ej: Apple, Samsung, Nike..." />
+                </div>
+
+                <!-- Precios e Inventario -->
+                <div class="form-group">
+                    <label class="form-label" for="costPrice">
+                        💰 Precio de Costo <span class="required">*</span>
+                    </label>
+                    <input type="number" id="costPrice" name="costPrice" class="form-input" placeholder="0.00" step="0.01" min="0" required />
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="salePrice">
+                        💵 Precio de Venta <span class="required">*</span>
+                    </label>
+                    <input type="number" id="salePrice" name="salePrice" class="form-input" placeholder="0.00" step="0.01" min="0" required />
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="stock">
+                        📊 Cantidad en Stock <span class="required">*</span>
+                    </label>
+                    <input type="number" id="stock" name="stock" class="form-input" placeholder="0" min="0" required />
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="minStock">⚠️ Stock Mínimo</label>
+                    <input type="number" id="minStock" name="minStock" class="form-input" placeholder="5" min="0" />
+                </div>
+
+                <!-- Descripción -->
+                <div class="form-group full-width">
+                    <label class="form-label" for="description">📄 Descripción del Producto</label>
+                    <textarea id="description" name="description" class="form-textarea" placeholder="Describe las características..."></textarea>
+                </div>
+            </div>
+
+            <!-- Form Actions -->
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">✅ Agregar Producto</button>
+            </div>
+        </form>
+    </div>
+</main>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const form = document.getElementById('productForm');
+            const costPrice = document.getElementById('costPrice');
+            const salePrice = document.getElementById('salePrice');
+
+            function updateMargin() {
+                const cost = parseFloat(costPrice.value) || 0;
+                const sale = parseFloat(salePrice.value) || 0;
+                if (cost > 0 && sale > 0) {
+                    const margin = ((sale - cost) / cost * 100).toFixed(1);
+                    console.log(`Margen de ganancia: ${margin}%`);
+                }
+            }
+
+            costPrice.addEventListener('input', updateMargin);
+            salePrice.addEventListener('input', updateMargin);
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                const submitBtn = form.querySelector('button[type="submit"]');
+                submitBtn.classList.add('loading');
+
+                setTimeout(() => {
+                    submitBtn.classList.remove('loading');
+                    alert('✅ Producto agregado exitosamente!');
+                    form.reset();
+                }, 2000);
+            });
+        });
+    </script>
+}

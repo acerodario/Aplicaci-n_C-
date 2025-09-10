@@ -1,0 +1,96 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutEliminar.cshtml";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="icon">🗑️</div>
+        <h2>Eliminar Producto</h2>
+    </div>
+</div>
+
+<div class="warning-container">
+    <div class="warning-header">
+        <div class="warning-title">
+            <div class="icon">⚠️</div>
+            <h3>¡Atención! Esta acción no se puede deshacer</h3>
+        </div>
+        <p class="warning-text">
+            Estás a punto de eliminar permanentemente este producto del sistema.
+            Por favor revisa cuidadosamente la información antes de continuar.
+        </p>
+    </div>
+
+    <div class="product-info">
+        <div class="product-card">
+            <div class="product-header">
+                <div class="product-icon">📱</div>
+                <div>
+                    <h3 class="product-name">iPhone 15 Pro Max</h3>
+                    <p class="product-sku">SKU: IP15PM-256-BLK</p>
+                </div>
+            </div>
+
+            <div class="product-details">
+                <div class="detail-item">
+                    <span class="detail-label">📁 Categoría:</span>
+                    <span class="detail-value">Electrónica</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">🏢 Marca:</span>
+                    <span class="detail-value">Apple</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">💰 Precio Costo:</span>
+                    <span class="detail-value">$850.00</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">💵 Precio Venta:</span>
+                    <span class="detail-value">$1,200.00</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">📦 Stock Actual:</span>
+                    <span class="detail-value">25 unidades</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">⚠️ Stock Mínimo:</span>
+                    <span class="detail-value">5 unidades</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="consequences">
+            <div class="consequences-title">
+                <div class="icon">⚡</div>
+                <h4>Consecuencias de eliminar este producto:</h4>
+            </div>
+            <ul class="consequences-list">
+                <li>Se eliminará permanentemente del inventario</li>
+                <li>No podrá ser vendido en futuras transacciones</li>
+                <li>El historial de ventas se mantendrá por motivos contables</li>
+                <li>Las referencias en reportes existentes quedarán marcadas como "Producto eliminado"</li>
+                <li>Esta acción no se puede revertir</li>
+            </ul>
+        </div>
+
+        <div class="confirmation-section">
+            <p class="confirmation-title">Para continuar, debes confirmar que entiendes las consecuencias:</p>
+            <div class="confirmation-checkbox">
+                <input type="checkbox" id="confirmDelete">
+                <label for="confirmDelete" class="confirmation-text">
+                    Entiendo que esta acción eliminará permanentemente el producto <strong>"iPhone 15 Pro Max"</strong>
+                    del sistema y que no podrá ser recuperado. Confirmo que deseo proceder con la eliminación.
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <div class="action-buttons">
+        <a asp-controller="Admin" asp-action="Admin" class="btn btn-secondary">❌ Cancelar</a>
+        <button class="btn btn-danger" id="deleteBtn">🗑️ Eliminar Permanentemente</button>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/admin/eliminar.js"></script>
+}
